@@ -4,6 +4,8 @@
 [![StackBay Fortress — Agent CostGuard Spend-Capped Railway Proxy](./docs/preview.png)](https://stackbay.netlify.app)
 
 > **Live TCO Router & Security Scanner:** [stackbay.netlify.app](https://stackbay.netlify.app) · **Companion Hardened n8n Template:** [spleyapp/n8n-hardened-railway](https://github.com/spleyapp/n8n-hardened-railway) · **x402 API:** `$0.02` Base USDC
+
+> **Technical Deep Dive:** [6 Days to Dec 11 gpt-5/o3 Cutoff + Post-Black-October Agent Hardening Guide (DEV.to)](https://dev.to/spleyapp/6-days-to-the-dec-11-gpt-5o3-cutoff-post-cve-2026-21858-n8n-hardening-auditing-self-hosted-ai-2kdp) · **All 9 Live Spley Tools & Kit Previews:** [spleyapp.github.io](https://spleyapp.github.io/)
 <!-- SPLEY-HERO-END -->
 
 Zero-dependency Node 22 OpenAI/OpenRouter-compatible reverse proxy engineered in response to the **Oct 20–21, 2026 $740k LLMjacking wave (100k workspaces)**, **100k leaked `.claude/settings.local.json` repos**, **OpenClaw `CVE-2026-145077` (CVSS 8.8)**, **Gemini CLI `CVE-2026-85259` (CVSS 10.0)**, and the **Dec 11, 2026 OpenAI `gpt-5`/`o3` shutdown**.
