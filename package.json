@@ -1,0 +1,10 @@
+{
+  "name": "agent-costguard-railway",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency AI Agent LLM Cost-Cap Kill-Switch & Rate-Limiting Reverse Proxy for Railway 1-Click Deploy",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  }
+}
